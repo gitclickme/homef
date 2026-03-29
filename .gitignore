@@ -137,6 +137,6 @@ dist
 .ui/.angular*
 .ui/.vscode*
 .ui/public*
-.api/dep*
+.dep*
 .db*
 .hf*
