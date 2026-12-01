@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { FormBuilder, FormGroup, FormsModule, ReactiveFormsModule, Validators } from '@angular/forms';
 import { VendorService } from '../../_service/vendor.service';
 import { DialogService } from '../../_share/dialog/dialog.service';
@@ -13,7 +13,7 @@ import { dialogType } from '../../_share/dialog/dialog-enumerator';
   templateUrl: './vendor-detail.component.html',
   styleUrl: './vendor.component.css'
 })
-export class VendorDetailComponent {
+export class VendorDetailComponent implements OnInit{
   constructor(private vendorService: VendorService,
               private formBuilder: FormBuilder,
               private dialogService: DialogService
@@ -23,10 +23,10 @@ export class VendorDetailComponent {
 @Input() formType : FormEnum = FormEnum.new;
 @Output() ret = new EventEmitter();
 
-vendorFormGroup!: FormGroup;
+vendorFormGroup!: FormGroup ;
 show ={new:true};
 
-OnInit(): void {
+ngOnInit(): void {
     this.show.new = this.formType == FormEnum.new;
     this.createVendorForm();
 }

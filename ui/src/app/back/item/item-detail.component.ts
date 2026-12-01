@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { ItemService } from '../../_service/item.service';
 import { FormArray, FormBuilder, FormControl, FormGroup, FormsModule, ReactiveFormsModule, Validators } from '@angular/forms';
 import { DialogService } from '../../_share/dialog/dialog.service';
@@ -15,7 +15,7 @@ import { CommonModule } from '@angular/common';
   templateUrl: './item-detail.component.html',
   styleUrl: './item.component.css'
 })
-export class ItemDetailComponent {
+export class ItemDetailComponent implements OnInit {
 
   constructor(private itemService: ItemService,
     private formBuilder : FormBuilder,
@@ -27,7 +27,7 @@ export class ItemDetailComponent {
   @Input() formType: FormEnum = FormEnum.new;
   @Output() formRet = new EventEmitter();
 
-  itemFormGroup! : FormGroup;
+  protected itemFormGroup: FormGroup = new FormGroup({});
   vendorList: MVendor[] = [];
   show ={new: true}
 

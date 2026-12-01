@@ -1,5 +1,5 @@
  
- DB_HOST= 192.168.0.112
+ DB_HOST= 192.168.0.116
  DB_USER= userAdmin
  DB_PASSWORD=serverMidas20@GM
  DB_PORT= 3306

@@ -19,9 +19,11 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <ng-container *ngIf="show.new">
-                          <app-vendor-detail [formType]="show.formType" [vendor]="vendor" (ret)="onVendorFormReturn($event)"></app-vendor-detail>
-                        </ng-container>
+                      <tr *ngIf="show.new">
+                        <td colspan="6">
+                           <app-vendor-detail [formType]="show.formType" [vendor]="vendor" (ret)="onVendorFormReturn($event)"></app-vendor-detail>
+                        </td>
+                      </tr>
                         <tr class="mouse-pointer" *ngFor="let item of vendorList">
                           <ng-container *ngIf="!item.tableManagement.isEditing">
                             <td>{{item.vendorName}}</td>
@@ -31,7 +33,7 @@
                           </ng-container>
 
                           <ng-container *ngIf="item.tableManagement.isEditing">
-                            <td colspan="4">
+                            <td colspan="5">
                               <app-vendor-detail [formType]="show.formType" [vendor]="item" (ret)="onVendorFormReturn($event)"></app-vendor-detail>
                             </td>
                           </ng-container>

@@ -21,7 +21,7 @@
           <tbody>
             <ng-container *ngIf="show.new">
             <tr>
-              <td colspan="5">
+              <td colspan="6">
                 <app-item-detail [item]="newItem" [formType]="show.formType" (formRet)="onFormReturn($event)"></app-item-detail>
             </tr>
             </ng-container>
@@ -35,7 +35,7 @@
               </ng-container>
 
               <ng-container *ngIf="item.tableManagement.isEditing">
-                <td colspan="5">
+                <td colspan="6">
                 <app-item-detail [item]="item" [formType]="show.formType" (formRet)="onFormReturn($event)"></app-item-detail>
               </ng-container>
 

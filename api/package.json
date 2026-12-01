@@ -4,27 +4,22 @@
   "description": "homeF as AI",
   "main": "dep/api/src/index.js",
   "scripts": {
-   
     "postinstall": "npm run build",
     "build": "tsc --build",
     "start": "node ./dep/api/src/index.js",
-  
     "start:test": "cross-env NODE_ENV=test node dep/src/index.js",
-   
-    "dev":  "dotenv -e .env.development nodemon --exec tsx src/index.ts",
+    "dev": "dotenv -e .env.development nodemon --exec tsx src/index.ts",
     "click": "dotenv -e .env.click nodemon --exec tsx src/index.ts",
     "hostinger": "dotenv -e .env.production nodemon --exec tsx src/index.ts",
-
     "build-test": "dotenv -e .env.development npm run build",
     "build-click": "dotenv -e .env.click tsc --build",
-    "build-prod":  "dotenv -e .env.production tsc --build"
+    "build-prod": "dotenv -e .env.production tsc --build"
   },
   "author": "click",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^3.0.2",
     "dotenv": "^16.5.0",
-    "dotenv-cli": "^11.0.0",
     "express": "^5.1.0",
     "joi": "^17.13.3",
     "jsonwebtoken": "^9.0.2",
@@ -46,6 +41,7 @@
     "@typescript-eslint/eslint-plugin": "^8.33.1",
     "@typescript-eslint/parser": "^8.33.1",
     "cross-env": "^7.0.3",
+    "dotenv-cli": "^11.0.0",
     "eslint": "^9.28.0",
     "eslint-config-prettier": "^10.1.5",
     "eslint-plugin-prettier": "^5.4.1",

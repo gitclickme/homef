@@ -9,19 +9,19 @@
     <div [ngClass]="{'collapse navbar-collapse':true, 'show':show.menu }" id="navbarStatic">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         <li class="nav-item">
-           <a class="nav-link active" aria-current="page" routerLink="out">Out</a>
+           <a class="nav-link active" aria-current="page"  (click)="showMenu()" routerLink="out">Out</a>
         </li>
           <li class="nav-item">
-           <a class="nav-link active" aria-current="page" routerLink="in">In</a>
+           <a class="nav-link active" aria-current="page" (click)="showMenu()" routerLink="in">In</a>
         </li>
         <li class="nav-item">
-           <a class="nav-link active" aria-current="page" routerLink="item">Item</a>
+           <a class="nav-link active" aria-current="page" (click)="showMenu()" routerLink="item">Item</a>
         </li>
          <li class="nav-item">
-           <a class="nav-link active" aria-current="page" routerLink="vendor">Vendor</a>
+           <a class="nav-link active" aria-current="page" (click)="showMenu()" routerLink="vendor">Vendor</a>
         </li>
         <li class="nav-item">
-           <a class="nav-link active" aria-current="page" routerLink="budget">Budget</a>
+           <a class="nav-link active" aria-current="page" (click)="showMenu()" routerLink="budget">Budget</a>
         </li>
       </ul>
     </div>
