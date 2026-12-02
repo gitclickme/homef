@@ -6,12 +6,12 @@ import { MBudget } from '@model/MBudget';
 import { formCommandEnum, FormEnum } from '../../_share/enum/form-enum';
 import { dialogType } from '../../_share/dialog/dialog-enumerator';
 import { ItemService } from '../../_service/item.service';
-import { CommonModule } from '@angular/common';
+
 import { MItem } from '@model/MItem';
 
 @Component({
   selector: 'app-budget-detail',
-  imports: [CommonModule, FormsModule, ReactiveFormsModule],
+  imports: [FormsModule, ReactiveFormsModule],
   templateUrl: './budget-detail.component.html',
   styleUrl: './budget.component.css'
 })

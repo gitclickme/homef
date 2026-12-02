@@ -3,11 +3,11 @@ import { Dialog } from './idialog';
 import { Subscription } from 'rxjs';
 import { DialogService } from './dialog.service';
 import { dialogType } from './dialog-enumerator';
-import { CommonModule } from '@angular/common';
+
 
 @Component({
   selector: 'app-dialog',
-  imports: [CommonModule],
+  imports: [],
   templateUrl: './dialog.component.html',
   styleUrl: './dialog.component.css'
 })

@@ -5,12 +5,12 @@ import { VendorService } from '../../_service/vendor.service';
 import { MTable, tableItemManagement } from '@model/m-table';
 import { MVendor } from '@model/MVendor';
 import { formCommandEnum, FormEnum } from '../../_share/enum/form-enum';
-import { CommonModule } from '@angular/common';
+
 import { VendorDetailComponent } from "./vendor-detail.component";
 
 @Component({
   selector: 'app-vendor',
-  imports: [CommonModule, VendorTypePipe, ActivePipe, VendorDetailComponent],
+  imports: [VendorTypePipe, ActivePipe, VendorDetailComponent],
   templateUrl: './vendor.component.html',
   styleUrl: './vendor.component.css'
 })

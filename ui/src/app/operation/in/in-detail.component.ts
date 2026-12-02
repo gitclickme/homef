@@ -8,11 +8,11 @@ import { VendorTypeEnum } from '../../_share/enum/vendor-type-enum';
 import { VendorService } from '../../_service/vendor.service';
 import { DialogService } from '../../_share/dialog/dialog.service';
 import { BookService } from '../../_service/book.service';
-import { CommonModule } from '@angular/common';
+
 
 @Component({
   selector: 'app-in-detail',
-  imports: [CommonModule , FormsModule, ReactiveFormsModule],
+  imports: [FormsModule, ReactiveFormsModule],
   templateUrl: './in-detail.component.html',
   styleUrl: './in.component.css'
 })

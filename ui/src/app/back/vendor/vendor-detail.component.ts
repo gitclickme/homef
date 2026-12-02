@@ -1,4 +1,4 @@
-import { CommonModule } from '@angular/common';
+
 import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { FormBuilder, FormGroup, FormsModule, ReactiveFormsModule, Validators } from '@angular/forms';
 import { VendorService } from '../../_service/vendor.service';
@@ -9,7 +9,7 @@ import { dialogType } from '../../_share/dialog/dialog-enumerator';
 
 @Component({
   selector: 'app-vendor-detail',
-  imports: [CommonModule, FormsModule, ReactiveFormsModule],
+  imports: [FormsModule, ReactiveFormsModule],
   templateUrl: './vendor-detail.component.html',
   styleUrl: './vendor.component.css'
 })

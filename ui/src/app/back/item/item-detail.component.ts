@@ -7,11 +7,11 @@ import { formCommandEnum, FormEnum } from '../../_share/enum/form-enum';
 import { MItem } from '@model/MItem';
 import { MVendor } from '@model/MVendor';
 import { dialogType } from '../../_share/dialog/dialog-enumerator';
-import { CommonModule } from '@angular/common';
+
 
 @Component({
   selector: 'app-item-detail',
-  imports: [CommonModule, ReactiveFormsModule, FormsModule],
+  imports: [ReactiveFormsModule, FormsModule],
   templateUrl: './item-detail.component.html',
   styleUrl: './item.component.css'
 })
